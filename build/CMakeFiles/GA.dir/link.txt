@@ -1,0 +1,1 @@
+/usr/bin/cuda-g++ -g -rdynamic CMakeFiles/GA.dir/GA.cpp.o -o GA 

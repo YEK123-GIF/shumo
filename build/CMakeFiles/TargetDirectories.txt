@@ -1,0 +1,4 @@
+/home/vscodeproject/数学建模/build/CMakeFiles/GA.dir
+/home/vscodeproject/数学建模/build/CMakeFiles/PSO.dir
+/home/vscodeproject/数学建模/build/CMakeFiles/edit_cache.dir
+/home/vscodeproject/数学建模/build/CMakeFiles/rebuild_cache.dir

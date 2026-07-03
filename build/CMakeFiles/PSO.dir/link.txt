@@ -1,0 +1,1 @@
+/usr/bin/cuda-g++ -g -rdynamic CMakeFiles/PSO.dir/PSO.cpp.o -o PSO 

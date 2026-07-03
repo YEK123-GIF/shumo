@@ -1,0 +1,65 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "a",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "GA::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-GA-Debug-19b7b634ed63d003a916.json",
+					"name" : "GA",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "PSO::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-PSO-Debug-3cafd4db281dd46abe21.json",
+					"name" : "PSO",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/vscodeproject/\u6570\u5b66\u5efa\u6a21/build",
+		"source" : "/home/vscodeproject/\u6570\u5b66\u5efa\u6a21/\u667a\u80fd\u4f18\u5316\u7b97\u6cd5"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

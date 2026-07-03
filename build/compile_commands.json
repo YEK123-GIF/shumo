@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/vscodeproject/数学建模/build",
+  "command": "/usr/bin/cuda-g++   -g -o CMakeFiles/GA.dir/GA.cpp.o -c /home/vscodeproject/数学建模/智能优化算法/GA.cpp",
+  "file": "/home/vscodeproject/数学建模/智能优化算法/GA.cpp",
+  "output": "CMakeFiles/GA.dir/GA.cpp.o"
+},
+{
+  "directory": "/home/vscodeproject/数学建模/build",
+  "command": "/usr/bin/cuda-g++   -g -o CMakeFiles/PSO.dir/PSO.cpp.o -c /home/vscodeproject/数学建模/智能优化算法/PSO.cpp",
+  "file": "/home/vscodeproject/数学建模/智能优化算法/PSO.cpp",
+  "output": "CMakeFiles/PSO.dir/PSO.cpp.o"
+}
+]
