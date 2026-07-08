@@ -207,7 +207,7 @@ class GA:
             children = self.mutation(children, mutation_rate)
 
             # 回填精英 
-            children[:self.elite_k] = elites # 将精英个体放回下一代种群
+            children[:self.elite_k] = elites # 将精英个体放回下一代种群 就是把新一代前 elite_k 个位置直接替换成上一代最好的个体 因为新个体的效果是随机分布的
             self.pop = children
 
             # 评估
